@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:krebs-leyva-2025-conjecture-1-2:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/Combinatorics/Graph/Coloring/KrebsC12Settlement.lean"
+      },
+      "lineage": "collected:krebs-leyva-2025-conjecture-1-2:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "krebs-leyva-2025-conjecture-1-2",
+      "scope": "in_scope",
+      "statement": "The matrix $A$ has independent columns, distinct nonzero rows and is\nblock-indecomposable. Its quotient group is\n$\\mathbb Z/q\\mathbb Z\\oplus\\mathbb Z^{m-r}$, and $X(A)$ is loopless of\ndegree $2m$ with chromatic number $q=2r-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Block-indecomposable counterexamples to Krebs–Leyva Conjecture 1.2",
+      "toolchain": null,
+      "version": 3,
+      "work": "krebs-leyva-2025-conjecture-1-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:krebs-leyva-2025-conjecture-1-2:3:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/Combinatorics/Graph/Coloring/KrebsC12Settlement.lean"
+      },
+      "lineage": "collected:krebs-leyva-2025-conjecture-1-2:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "krebs-leyva-2025-conjecture-1-2",
+      "scope": "in_scope",
+      "statement": "The matrix $B$ has independent columns, distinct nonzero rows and is\nblock-indecomposable. Its quotient group is $\\mathbb Z^{m-r}$,\nand $X(B)$ is loopless of degree $2m$ with $\\chi(X(B))=k$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Block-indecomposable counterexamples to Krebs–Leyva Conjecture 1.2",
+      "toolchain": null,
+      "version": 3,
+      "work": "krebs-leyva-2025-conjecture-1-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:krebs-leyva-2025-conjecture-1-2:3:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/Combinatorics/Graph/Coloring/KrebsC12Settlement.lean"
+      },
+      "lineage": "collected:krebs-leyva-2025-conjecture-1-2:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "krebs-leyva-2025-conjecture-1-2",
+      "scope": "in_scope",
+      "statement": "These matrices have independent columns, no zero rows and no nontrivial\nblock decomposition under the stated operations. Their graphs are loopless\nand four-chromatic.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Block-indecomposable counterexamples to Krebs–Leyva Conjecture 1.2",
+      "toolchain": null,
+      "version": 3,
+      "work": "krebs-leyva-2025-conjecture-1-2"
+    }
+  ]
+}

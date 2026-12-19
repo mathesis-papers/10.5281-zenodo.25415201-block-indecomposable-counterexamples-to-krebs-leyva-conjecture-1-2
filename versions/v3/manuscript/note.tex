@@ -1,0 +1,242 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Block-indecomposable counterexamples to Krebs--Leyva Conjecture 1.2},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Abelian Cayley graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Block-indecomposable counterexamples to Krebs--Leyva Conjecture 1.2}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+The block-sum formula of Cervantes and Krebs (2023, Lemma~2.7) yields
+counterexamples to Krebs and Leyva's Conjecture~1.2
+(arXiv:2511.03028v1, \S1.1.3, p.~3).
+We give examples at every rank $r\ge3$ and every row count $m>r$ whose
+matrices have distinct nonzero rows, independent columns and no nontrivial block
+decomposition under signed row permutations and unimodular column operations.
+Their graphs are loopless, of degree $2m$, and have chromatic number $2r-1$.
+For torsion-free quotient groups we also realize every chromatic number
+from $2$ through $r+1$ with the same matrix properties.
+\end{abstract}
+
+\section{The conjecture and a block-sum counterexample}
+For an integer $m\times r$ matrix $M$, let $L$ be its integer column span in
+$\mathbb Z^m$. Write $[x]$ for the class of $x$ in $G=\mathbb Z^m/L$.
+The standardized Abelian Cayley graph $X(M)$ has vertex set $G$ and edges
+from $[x]$ to $[x]\pm[e_i]$, with $e_i$ the standard basis vectors.
+It has a loop exactly when some $[e_i]=0$. The rank parameter in
+\cite{krebsleyva} is the number $r$ of columns.
+Conjecture~1.2 of that paper asserts that for every fixed positive $r$,
+all sufficiently large $m$ have the following property. If $M$ has no
+zero row and $X(M)$ is loopless and nonbipartite, then $\chi(X(M))=3$.
+Theorems~1.9 and~1.1 there establish the cases $r=1,2$.
+
+Call a full-column-rank matrix with no zero rows \emph{block-indecomposable}
+if no signed row permutation and unimodular integer change of column basis
+put it in block-diagonal form with two or more blocks, each with positive
+row and column counts. These are the operations of
+\cite[Lemma~1.4]{krebsleyva}.
+
+For $r=3$, a simple counterexample follows from a known product formula.
+The two columns $5e_1,e_2-2e_1$ in $\mathbb Z^2$ give the complete graph
+on $\mathbb Z/5\mathbb Z$, since the steps are $\pm1,\pm2$. A single column consisting of $s$
+twos ($s\ge1$) gives a loopless bipartite graph by coloring with the sum
+of the coordinates modulo two. The block sum has chromatic number five
+by the maximum formula of Cervantes and Krebs \cite[Lemma~2.7]{cervanteskrebs}.
+It has no zero rows and has $s+2$ rows. We now give matrices that cannot
+be split into blocks by the operations above.
+
+Free Cayley graphs also provide a route at rank four. The free Cayley graph,
+introduced by Naserasr and Tardif and written $\Delta_{\mathbb Z}(H)$ in
+\cite[\S5.1]{nesetril}, contains the original graph \cite[Proposition~6]{nesetril},
+and Beaudou, Naserasr and Tardif
+\cite[Lemma~2.2 and p.~4]{beaudou} show equality of chromatic numbers in
+the free Abelian case. Take $K_4$ and add a path of length $\ell\ge2$ between
+two adjacent vertices, retaining their edge. The oriented edge differences
+generate a free Abelian group. Their integer relations have a fundamental
+cycle basis of rank four, with a nonzero row for every edge since all
+edges lie on cycles. The resulting loopless Cayley graphs have chromatic
+number four and $6+\ell$ matrix rows.
+
+\section{A coupled family with chromatic number $2r-1$}
+For integers $r\ge2$ and $m\ge r+1$, let $q=2r-1$ and $n=m-r+1\ge2$.
+Use the standard basis $e_1,\ldots,e_{r-1},f_1,\ldots,f_n$ of
+$\mathbb Z^m$. Let $A$ have the $r$ columns
+\begin{equation}\label{eq:torsion}
+e_i-i e_1\ (2\le i\le r-1),\qquad
+q e_1,\qquad e_1+\sum_{j=1}^{n}j f_j.
+\end{equation}
+The first list is empty if $r=2$.
+
+\begin{theorem}\label{thm:torsion}
+The matrix $A$ has independent columns, distinct nonzero rows and is
+block-indecomposable. Its quotient group is
+$\mathbb Z/q\mathbb Z\oplus\mathbb Z^{m-r}$, and $X(A)$ is loopless of
+degree $2m$ with chromatic number $q=2r-1$.
+\end{theorem}
+\begin{proof}
+Eliminate $e_2,\ldots,e_{r-1}$ by the first relations, and eliminate $f_1$
+by the last. The only remaining relation on $e_1,f_2,\ldots,f_n$ is
+$q e_1=0$. In particular the columns are independent over $\mathbb Q$
+(the minor on rows $e_1,\ldots,e_{r-1},f_1$ has determinant $\pm q$).
+The tail rows are distinct positive multiples of the last coordinate row.
+The remaining rows are distinct, nonzero and disjoint from the tail rows.
+The $\pm[e_i]$ exhaust the $q-1$ nonzero elements
+of the cyclic subgroup generated by $[e_1]$. Thus this subgroup is a
+$q$-clique. The remaining steps are the independent free generators
+$[f_2],\ldots,[f_n]$ and $[f_1]=-[e_1]-\sum_{j=2}^n j[f_j]$, with their
+negatives. Since $n\ge2$ and $[e_1]\ne0$, these and the torsion steps are
+all distinct and nonzero, including both signs. The degree is $2m$.
+
+For a matching coloring, map $e_i$ to $i$ in $\mathbb Z/q\mathbb Z$.
+Choose nonzero residues $a_1,\ldots,a_n$ with weighted sum
+$\sum_{j=1}^n ja_j=-1$ modulo $q$. Give $a_3,\ldots,a_n$ value $1$ and
+choose $a_2\in\{1,2\}$ so that $a_1=-1-2a_2-\sum_{j=3}^n j$ is
+nonzero modulo $q$. At most one choice fails because $q\ge3$ is odd.
+Sending $f_j$ to $a_j$ kills all the
+columns in \eqref{eq:torsion}. Every signed basis step has nonzero
+image, so the resulting map on the quotient is a proper $q$-coloring.
+
+To prove block-indecomposability, write $R_i$ and $S_j$ for the rows
+indexed by $e_i$ and $f_j$, respectively. In the displayed column order,
+$R_2,\ldots,R_{r-1},S_1$ are distinct coordinate rows and $S_j=jS_1$.
+The row relation modulo $q$ is
+\begin{equation}\label{eq:modrel}
+R_1+\sum_{i=2}^{r-1}iR_i-S_1\equiv0\pmod q.
+\end{equation}
+Suppose a unimodular column operation $U$ and signed row permutation give
+a block decomposition. Ignore the signs and reorder the rows back, retaining
+the partition into block supports. The proportional nonzero rows $S_jU$ must
+occupy the same block. A block not containing $R_1U$ has rows from
+$R_2U,\ldots,R_{r-1}U,S_1U$.
+Restrict \eqref{eq:modrel}, after multiplication by $U$, to this block's
+columns. The sum of the corresponding $iR_iU$ and, if present, $-S_1U$
+is divisible by $q$. Multiplying that sum by the integer inverse $U^{-1}$
+shows that the same sum of distinct coordinate rows is divisible by $q$.
+Its coefficients lie among $2,\ldots,r-1,-1$, none divisible by $q$.
+A nonempty block is therefore impossible without $R_1U$.
+\end{proof}
+
+In particular, at rank three every $m\ge4$ admits a block-indecomposable
+five-chromatic example. The result also gives counterexamples at every
+higher rank of Conjecture~1.2, with exact chromatic number growing with rank.
+
+\section{Torsion-free examples}
+For integers $r\ge1$, $m>r$ and $2\le k\le r+1$, put $n=m-r$.
+For $1\le i\le r$ set
+\[
+b_i=i+\left\lfloor\frac{i-1}{k-1}\right\rfloor.
+\]
+These form the first $r$ positive integers not divisible by $k$.
+In particular $b_i=i$ for $1\le i\le k-1$.
+Put $d=\max(b_r,n)$ and choose the unique integer $c\in\{d+1,\ldots,d+k\}$ with
+$c+\sum_{j=1}^n j\equiv0\pmod k$. In $\mathbb Z^m$ with standard basis
+$e_1,\ldots,e_r,f_1,\ldots,f_n$, take the columns of $B$ to be
+\begin{equation}\label{eq:free}
+e_i-b_i e_1\ (2\le i\le r),\qquad
+c e_1+\sum_{j=1}^n j f_j.
+\end{equation}
+
+\begin{theorem}\label{thm:free}
+The matrix $B$ has independent columns, distinct nonzero rows and is
+block-indecomposable. Its quotient group is $\mathbb Z^{m-r}$,
+and $X(B)$ is loopless of degree $2m$ with $\chi(X(B))=k$.
+\end{theorem}
+\begin{proof}
+The rows $e_2,\ldots,e_r,f_1$ form an identity minor, and the row $e_1$
+has entries $-b_2,\ldots,-b_r,c$, all nonzero. For $r\ge2$ this row, the
+other coordinate rows and the distinct nonzero tail rows are all different.
+For $r=1$ the first row is distinct from the tail entries since $c>n$.
+Eliminating $e_i$ ($i\ge2$) and $f_1$ leaves free generators
+$[e_1],[f_2],\ldots,[f_n]$. The steps $[e_i]=b_i[e_1]$ are distinct up to
+sign, as are the free steps $[f_j]$ for $j\ge2$. The remaining step
+$[f_1]=-c[e_1]-\sum_{j=2}^n j[f_j]$ is different up to sign from all the
+others, even if $n=1$, since $c>b_r$. All are of infinite order.
+
+The map $e_i\mapsto b_i$, $f_j\mapsto1$ in $\mathbb Z/k\mathbb Z$ kills
+the columns of \eqref{eq:free} by the choice of $c$ and takes every step
+to a nonzero residue. The vertices $0,[e_1],\ldots,(k-1)[e_1]$ form a
+$k$-clique, since each positive difference belongs to the first $k-1$
+coordinate steps. Thus the chromatic number is exactly $k$.
+
+The $r+1$ rows indexed by $e_1,\ldots,e_r,f_1$ are minimally dependent
+over $\mathbb Q$ because the first is a linear combination of the other
+$r$ coordinate rows with every coefficient nonzero. These rows span
+$\mathbb Q^r$. A minimal dependence must lie in a single block, since
+otherwise restricting it to each occupied block gives a smaller
+dependence. It is preserved by signed row permutations and invertible
+column operations. The single block containing these rows uses all $r$
+columns. The conclusion follows.
+\end{proof}
+
+\section{The rank-three family and formal coverage}
+For each integer $t\ge1$, let $n=4t$ and take the three columns in $\mathbb Z^{n+3}$
+\begin{equation}\label{eq:lean}
+e_2-2e_1,\qquad e_3-3e_1,\qquad 4e_1+\sum_{j=1}^n j f_j.
+\end{equation}
+\begin{proposition}\label{prop:leanfamily}
+These matrices have independent columns, no zero rows and no nontrivial
+block decomposition under the stated operations. Their graphs are loopless
+and four-chromatic.
+\end{proposition}
+\begin{proof}
+The rows $e_2,e_3,f_1$ form an identity minor and the row $e_1$ has all
+entries nonzero. The same minimal dependence argument as in
+Theorem~\ref{thm:free} proves block-indecomposability. Give $e_i$ color
+$i$ and $f_j$ color $2$ modulo four. The last column has image
+$4+n(n+1)$, divisible by four, and the first two columns map to zero.
+Every basis step has nonzero color. The vertices
+$0,[e_1],2[e_1],3[e_1]$ form a four-clique by the first two relations.
+\end{proof}
+
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/Combinatorics/Graph/Coloring/KrebsC12Settlement.lean\#L198}{\texttt{KrebsC12Settlement.result}} \cite{lean}
+proves the negation of Conjecture~1.2 using looplessness and the
+four-clique lower bound for \eqref{eq:lean}. The matching upper bound,
+column independence and absence of matrix blocks in Proposition~\ref{prop:leanfamily}
+are proved above, as are Theorems~\ref{thm:torsion} and~\ref{thm:free}.
+The rank-one and rank-two results of \cite{krebsleyva} are consistent
+with these families. The general chromatic classification of rank-three
+square matrices mentioned in \S1.1.3 of that paper remains outside the
+scope of these results.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{krebsleyva} M.~Krebs and A.~Leyva,
+\emph{Chromatic numbers of rank-two Abelian Cayley graphs},
+arXiv:2511.03028v1 (2025).
+\url{https://arxiv.org/abs/2511.03028v1}.
+\bibitem{cervanteskrebs} J.~Cervantes and M.~Krebs,
+\emph{Chromatic numbers of Cayley graphs of abelian groups: A matrix method},
+arXiv:2303.06262v2 (2023).
+\url{https://arxiv.org/abs/2303.06262v2}.
+\bibitem{nesetril} J.~Ne\v{s}et\v{r}il and R.~\v{S}\'amal,
+\emph{On tension-continuous mappings}, arXiv:math/0602563v1 (2006).
+\url{https://arxiv.org/abs/math/0602563v1}.
+\bibitem{beaudou} L.~Beaudou, R.~Naserasr and C.~Tardif,
+\emph{Homomorphisms of binary Cayley graphs}, arXiv:1502.00776v1 (2015).
+\url{https://arxiv.org/abs/1502.00776v1}.
+\bibitem{lean} \href{https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/Combinatorics/Graph/Coloring/KrebsC12Settlement.lean}{\texttt{KrebsC12Settlement.lean}},
+declarations \texttt{claim} and \texttt{result}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 65555,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "157fa0df8aac1dd465d7fb0de5ddfaf16a14228b8dad839bcf52691819d33310",
+      "sha256": "157fa0df8aac1dd465d7fb0de5ddfaf16a14228b8dad839bcf52691819d33310"
+    },
+    "source": {
+      "bytes": 9049,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "6b2e8e8522b64ae2ce4445a45081ca73d8b76f273f100b6ccecc8985f9ce9f45",
+      "sha256": "6b2e8e8522b64ae2ce4445a45081ca73d8b76f273f100b6ccecc8985f9ce9f45"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The block-sum formula of Cervantes and Krebs (2023, Lemma 2.7) yields counterexamples to Krebs and Leyva's Conjecture 1.2 (arXiv:2511.03028v1, §1.1.3, p. 3). We give examples at every rank r ≥ 3 and every row count m > r whose matrices have distinct nonzero rows, independent columns and no nontrivial block decomposition under signed row permutations and unimodular column operations. Their graphs are loopless, of degree 2m, and have chromatic number 2r−1. For torsion-free quotient groups we also realize every chromatic number from 2 through r+1 with the same matrix properties.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/Combinatorics/Graph/Coloring/KrebsC12Settlement.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 65555,
+      "sha256": "157fa0df8aac1dd465d7fb0de5ddfaf16a14228b8dad839bcf52691819d33310",
+      "url": "/api/v1/collected-papers/krebs-leyva-2025-conjecture-1-2/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T10:28:32.983071156Z",
+    "record": "krebs-leyva-2025-conjecture-1-2",
+    "repository_name": "10.5281-zenodo.25415201-block-indecomposable-counterexamples-to-krebs-leyva-conjecture-1-2",
+    "source": {
+      "bytes": 9049,
+      "sha256": "6b2e8e8522b64ae2ce4445a45081ca73d8b76f273f100b6ccecc8985f9ce9f45",
+      "url": "/api/v1/collected-papers/krebs-leyva-2025-conjecture-1-2/files/source?version=3"
+    },
+    "title": "Block-indecomposable counterexamples to Krebs–Leyva Conjecture 1.2",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T10:28:32.983071156Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "krebs-leyva-2025-conjecture-1-2"
+  }
+}

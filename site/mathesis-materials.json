@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25415201-block-indecomposable-counterexamples-to-krebs-leyva-conjecture-1-2/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25415201-block-indecomposable-counterexamples-to-krebs-leyva-conjecture-1-2/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415201-block-indecomposable-counterexamples-to-krebs-leyva-conjecture-1-2",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415201-block-indecomposable-counterexamples-to-krebs-leyva-conjecture-1-2/",
+  "slides": [],
+  "version": 3,
+  "visualizations": [],
+  "work": "krebs-leyva-2025-conjecture-1-2"
+}
